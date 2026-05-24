@@ -1,0 +1,127 @@
+/* ===== ESTILO GENERAL ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Fondo inspirado en Hulk */
+    background: linear-gradient(
+        135deg,
+        #003300,
+        #00cc00,
+        #001100
+    );
+
+    color: white;
+}
+
+/* ===== CONTENEDOR ===== */
+
+.contenedor {
+    width: 80%;
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+
+    border: 5px solid #ff0000;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px #00ff00;
+}
+
+/* ===== TÍTULO ===== */
+
+h1 {
+    text-align: center;
+
+    font-size: 50px;
+
+    color: #ff0000;
+
+    text-shadow:
+        0 0 10px #000,
+        0 0 20px #00ff00;
+}
+
+/* ===== SUBTÍTULOS ===== */
+
+h2 {
+    color: #00ff00;
+
+    margin-top: 30px;
+}
+
+/* ===== LISTA ===== */
+
+ol {
+    background-color: rgba(255, 0, 0, 0.2);
+
+    padding: 20px;
+
+    border-left: 5px solid #00ff00;
+
+    border-radius: 10px;
+}
+
+ol li {
+    margin: 10px 0;
+
+    font-size: 18px;
+}
+
+/* ===== TABLA 2x2 ===== */
+
+table {
+    width: 100%;
+
+    margin-top: 20px;
+
+    border-collapse: collapse;
+}
+
+td {
+    border: 3px solid #00ff00;
+
+    padding: 25px;
+
+    text-align: center;
+
+    font-size: 22px;
+
+    background-color: rgba(255, 0, 0, 0.2);
+}
+
+/* ===== ENLACE ===== */
+
+a {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 12px 20px;
+
+    background-color: #ff0000;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #00ff00;
+
+    color: black;
+
+    transform: scale(1.05);
+}
